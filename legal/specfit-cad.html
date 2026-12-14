@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>SpecFit CAD — Safety, Fair Use, Terms and Privacy | DuelTech</title>
+  <meta name="description" content="Safety notice, trademark fair-use notice, purchase terms and privacy details for SpecFit CAD." />
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
+<h1 id="specfit-cad">SpecFit CAD</h1>
+<p><strong>Safety and fair-use notice, product terms and privacy details</strong> · Last updated December 14, 2026 · Site: specfit.dueltech.io</p>
+<p>SpecFit CAD sells dust-port adapters that connect power tools to vacuum hoses, as downloadable 3D-print files (.STL) and as printed parts. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
+<p><strong>Status:</strong> in preview. The production site shows a holding page. The Etsy shop and Slant 3D physical ordering are <strong>not open yet</strong>.</p>
+<p><span class="mark lr"><b>Subject to legal review:</b> Attorney review recommended for SpecFit CAD&#x27;s physical-product terms (safety restriction, liability cap, sole-proprietor product-liability exposure) before physical sales</span></p>
+<h2 id="1-safety-what-these-parts-are-for">1. Safety: what these parts are for</h2>
+<p>SpecFit CAD parts and .STL files are <strong>only low-pressure, non-structural slip-fit couplings for vacuum and dust extraction hoses.</strong></p>
+<p><strong>Never use them as:</strong> saw blade guards, structural tool mounts, attachments on spinning arbors, pressurized pneumatic or air-line fittings, electrical or battery adapters, or load-bearing brackets.</p>
+<p>You are responsible for routing hoses safely in your workshop and, if you print a file yourself, for your printer, material and print settings.</p>
+<h2 id="2-trademarks-fair-use">2. Trademarks (fair use)</h2>
+<p>Brand and model names (for example DeWalt, Bosch, Makita, Milwaukee, Mirka, Festool, Ridgid, Craftsman, Shop-Vac, Fein and Cen-Tec Systems) are used only to identify which dust-port sizes a part fits ("Compatible with …"). <strong>DuelTech and SpecFit CAD are not affiliated with, endorsed, licensed or sponsored by any of these trademark owners.</strong> Our files carry no manufacturer logos.</p>
+<h2 id="3-how-you-can-buy">3. How you can buy</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Price</th>
+<th>Who sells it</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>specfit.dueltech.io — digital .STL</td>
+<td>$4.99 one-time</td>
+<td>DuelTech, paid through Stripe</td>
+<td>Preview</td>
+</tr>
+<tr>
+<td>specfit.dueltech.io — printed matte black PETG adapter</td>
+<td>$26.95 + $5.49 shipping</td>
+<td>Slant 3D (Portals): checkout, tax, printing, shipping and returns under Slant 3D's terms</td>
+<td>Once enabled</td>
+</tr>
+<tr>
+<td>Etsy shop — digital .STL and printed adapters</td>
+<td>$4.99 (.STL), $26.95 + $5.49 shipping (printed)</td>
+<td>DuelTech on Etsy (Etsy Payments); printed parts made and shipped by Slant 3D (Teleport)</td>
+<td>Once enabled</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every buyer can generate free custom-offset .STL files (±0.5 mm or ±1.0 mm) at specfit.dueltech.io/fit.</p>
+<h2 id="4-refunds-and-fit-problems">4. Refunds and fit problems</h2>
+<ul>
+<li><strong>Digital .STL:</strong> files are final once downloaded, except if the file is corrupted or not a valid printable mesh, when we replace it or refund it <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Digital STL finality except corrupted/non-manifold files (suggested in brief)</span>. If the fit is off, use the free offset files first.</li>
+<li><strong>Printed parts bought through Slant 3D Portals:</strong> returns and replacements are handled by Slant 3D under its terms.</li>
+<li><strong>Etsy orders:</strong> follow our Etsy shop policies <span class="mark ph" title="Placeholder">[Etsy shop return window and policies (set at shop setup)]</span>. If a printed part gets two fit complaints, we pause that part automatically and contact you about a replacement or refund.</li>
+</ul>
+<h2 id="5-data-we-process">5. Data we process</h2>
+<ul>
+<li>The model finder and the /fit page use only the tool and hose models and offset choices you select. No file uploads.</li>
+<li>On /fit you may enter an Etsy receipt number or Stripe order email; it is returned to your browser and not saved in a database.</li>
+<li><strong>Web .STL purchase:</strong> your email and payment confirmation from Stripe. Delivery email via Resend <span class="mark ph" title="Placeholder">[Automated STL delivery email setup]</span>.</li>
+<li><strong>Slant 3D Portals orders:</strong> Slant 3D collects your name, address, email and payment directly.</li>
+<li><strong>Etsy orders (once open):</strong> we receive the order from Etsy (buyer name, Etsy username, items, shipping address for printed parts, and your messages). For printed parts we send your shipping name, address and part to Slant 3D to print and ship by USPS.</li>
+<li>We keep only counts of orders and fit refunds per part (no personal data) to pause problem parts.</li>
+</ul>
+<p><strong>Retention:</strong> Etsy order records, Slant 3D order records and our local fit-support notes <span class="mark ph" title="Placeholder">[Retention period for SpecFit order and support records]</span>; payment records 7 years <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 7-year financial retention</span>.</p>
+<h2 id="6-liability">6. Liability</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Product liability cap subject to legal review</span></p>
+<p>To the fullest extent the law allows, our liability for a part or file is limited to the price you paid for it ($4.99 for an .STL, or $26.95 plus shipping for a printed adapter). Nothing limits liability that the law does not allow us to limit, including for personal injury caused by our negligence where that applies. Other limits in the <a href="/legal/terms#11-limit-of-liability">Terms of Service</a> also apply.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag lr">Subject to legal review</span> Attorney review recommended for SpecFit CAD&#x27;s physical-product terms (safety restriction, liability cap, sole-proprietor product-liability exposure) before physical sales</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Digital STL finality except corrupted/non-manifold files (suggested in brief)</li><li><span class="tag ph">Placeholder</span> Etsy shop return window and policies (set at shop setup)</li><li><span class="tag ph">Placeholder</span> Automated STL delivery email setup</li><li><span class="tag ph">Placeholder</span> Retention period for SpecFit order and support records</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 7-year financial retention</li><li><span class="tag lr">Subject to legal review</span> Product liability cap subject to legal review</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

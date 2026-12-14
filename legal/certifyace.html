@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>CertifyACE — Terms and Privacy | DuelTech</title>
+  <meta name="description" content="16 CFR 1110.15 terms, refund rules and privacy details for CertifyACE." />
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
+<h1 id="certifyace">CertifyACE</h1>
+<p><strong>Product terms and privacy details</strong> · Last updated December 14, 2026 · Site: certifyace.dueltech.io</p>
+<p>CertifyACE turns your existing certificate data and lab-report text into a CPSC Product Registry CSV (Upload V3) and a customs-broker reference sheet. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
+<p><strong>Status:</strong> in preview. The production site shows a holding page. Purchase confirmation by Stripe webhook is being connected before launch.</p>
+<h2 id="1-what-certifyace-is-and-is-not-16-cfr-111015">1. What CertifyACE is — and is not (16 CFR § 1110.15)</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Attorney review of the 16 CFR § 1110.15 terms recommended before scaling (open question in the Antigravity brief)</span></p>
+<ul>
+<li>CertifyACE is <strong>deterministic CSV and document formatting software only</strong>.</li>
+<li>It is <strong>not</strong> legal counsel, <strong>not</strong> a licensed customs broker and <strong>not</strong> a CPSC-accepted laboratory.</li>
+<li>It <strong>never</strong> connects to or submits anything to CPSC's Product Registry or to CBP.</li>
+<li>Under 16 CFR § 1110.15, only the importer of record or domestic manufacturer may certify a General Certificate of Conformity (GCC) or Children's Product Certificate (CPC), inside their own CPSC business account. <strong>You certify; we format.</strong></li>
+<li>We do not claim that missing Registry data causes immediate border seizures.</li>
+</ul>
+<h2 id="2-checkout-acceptance">2. Checkout acceptance</h2>
+<p>Before checkout or any re-export, you must tick three boxes confirming that:</p>
+<ol>
+<li>you reviewed every extracted cell against your original lab test report(s);</li>
+<li>you understand the non-certifier role above; and</li>
+<li>you accept the fee-capped liability limit in section 6.</li>
+</ol>
+<h2 id="3-data-we-process">3. Data we process</h2>
+<ul>
+<li><strong>Free tariff lookup:</strong> the 6–10 digit HTS code you enter. Not linked to you.</li>
+<li><strong>Pre-flight review (up to 50 SKUs per batch):</strong> certificate data from the CSV rows you paste or the lab-report text you drop in (up to 48,000 characters): product IDs (SKU/GTIN/UPC/model), certificate type, product name, manufacturer and factory name and address, country, manufacture and test dates, HTS code, lab name and CPSC lab ID, citation codes, and the <strong>records point-of-contact name, email, phone and mailing address</strong> that the CPSC CSV requires.</li>
+<li>Your browser reads the file and sends its text over HTTPS. We do not store PDF files.</li>
+<li><strong>AI extraction:</strong> only when you submit lab-report text, it is sent to OpenAI (<code>gpt-4o-mini</code>), or Anthropic as a fallback, to extract fields. Pasted CSV is parsed without AI. See <a href="/legal/privacy#5-ai-processing">Privacy Policy section 5</a> on provider retention <span class="mark ph" title="Placeholder">[Whether CertifyACE sets &quot;store: false&quot; / zero data retention before launch]</span>.</li>
+<li><strong>Checkout:</strong> the three acceptance flags with time, optional receipt email, Stripe session ID, tier, and your 30-day workspace (remaining edits and normalized SKU rows).</li>
+<li><strong>Refund check:</strong> the CSV text, CPSC error message, workspace token and Stripe payment ID you submit.</li>
+</ul>
+<h2 id="4-retention">4. Retention</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unpaid pre-flight jobs</td>
+<td>15 minutes. Deleted automatically every 15 minutes from memory and the database. Deleted rows leave database backups on the provider's normal rotation <span class="mark ph" title="Placeholder">[Supabase backup retention days]</span>.</td>
+</tr>
+<tr>
+<td>Paid workspace</td>
+<td>Access ends after 30 days. <span class="mark ph" title="Placeholder">[Deletion schedule for expired paid workspaces (automatic deletion not built yet)]</span></td>
+</tr>
+<tr>
+<td>Watchlist SKUs</td>
+<td>Kept while your Watchlist subscription is active. <span class="mark ph" title="Placeholder">[Deletion schedule after Watchlist cancellation]</span></td>
+</tr>
+<tr>
+<td>Payments and invoices</td>
+<td>7 years <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 7-year financial retention</span></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="5-prices-refunds-and-cancellation">5. Prices, refunds and cancellation</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Product</th>
+<th>Billing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$24</td>
+<td>Single-SKU CPSC CSV V3 and broker packet, with 5 free re-exports within 30 days</td>
+<td>One-time</td>
+</tr>
+<tr>
+<td>$79</td>
+<td>20-SKU bulk registry pack, with 5 free re-exports within 30 days</td>
+<td>One-time</td>
+</tr>
+<tr>
+<td>$19/month</td>
+<td>Retest and batch-version expiration watchlist (alerts at 60, 30 and 7 days, up to 20 SKUs)</td>
+<td>Monthly, renews until cancelled</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Refunds.</strong> Within 14 days of purchase, if our refund check confirms the generated CSV breaks the CPSC CSV Upload V3 rules without changes on your side, you get a full refund of the $24 or $79 fee.</li>
+<li><strong>Fixed by free re-export instead of refund:</strong> (a) the file was opened and re-saved in Excel, which can add a byte-order mark or change dates — download a fresh copy from your workspace; (b) a "Manufacturer Is New?" mismatch in your CPSC account — fix it with one of your free edits.</li>
+<li><strong>Watchlist cancellation:</strong> through the Stripe customer portal, or by email to <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> before the next billing date <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> CertifyACE Watchlist cancellation by Stripe portal plus email</span>. Access continues to the end of the paid month.</li>
+<li>CPSC Registry accounts are free. We never collect or pay customs duties, processing fees or broker fees.</li>
+</ul>
+<h2 id="6-liability">6. Liability</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Fee-capped liability subject to legal review</span></p>
+<p>Our total liability for formatting defects is capped at the packet fee you paid ($24 or $79), or one month's fee ($19) for the Watchlist <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Watchlist liability cap = one month&#x27;s $19 fee</span>. Other limits in the <a href="/legal/terms#11-limit-of-liability">Terms of Service</a> also apply.</p>
+<h2 id="7-open-source-linter">7. Open-source linter</h2>
+<p>The <code>cpsc-csv-linter</code> command-line tool is licensed separately under the MIT License, once published.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag lr">Subject to legal review</span> Attorney review of the 16 CFR § 1110.15 terms recommended before scaling (open question in the Antigravity brief)</li><li><span class="tag ph">Placeholder</span> Whether CertifyACE sets &quot;store: false&quot; / zero data retention before launch</li><li><span class="tag ph">Placeholder</span> Supabase backup retention days</li><li><span class="tag ph">Placeholder</span> Deletion schedule for expired paid workspaces (automatic deletion not built yet)</li><li><span class="tag ph">Placeholder</span> Deletion schedule after Watchlist cancellation</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 7-year financial retention</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> CertifyACE Watchlist cancellation by Stripe portal plus email</li><li><span class="tag lr">Subject to legal review</span> Fee-capped liability subject to legal review</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Watchlist liability cap = one month&#x27;s $19 fee</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Proven-Port — EULA and Privacy | DuelTech</title>
+  <meta name="description" content="End User License Agreement and privacy details for Proven-Port JetBrains plugins." />
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
+<h1 id="proven-port">Proven-Port</h1>
+<p><strong>End User License Agreement and privacy details</strong> · Last updated December 14, 2026</p>
+<p>Proven-Port publishes paid plugins for JetBrains IDEs, sold through JetBrains Marketplace. This page is the plugins' End User License Agreement ("EULA") and adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
+<p><strong>Status:</strong> no plugin is published yet. The first plugin is <span class="mark ph" title="Placeholder">[First plugin&#x27;s name and function]</span>.</p>
+<p><span class="mark lr"><b>Subject to legal review:</b> JetBrains advises that a plugin EULA be reviewed by a qualified attorney before publication</span></p>
+<h2 id="1-agreement">1. Agreement</h2>
+<p>This EULA is between you (the person or organization using the plugin) and Duel Gregory d/b/a DuelTech, the licensor. <strong>JetBrains s.r.o. and its affiliates and resellers are not party to this EULA</strong> and have no obligation or liability to you under it. JetBrains sells the plugin as reseller and handles purchases, billing, tax and refunds under its own terms. By installing, starting a trial of or using the plugin you accept this EULA.</p>
+<h2 id="2-licence">2. Licence</h2>
+<p>A limited, worldwide, non-exclusive, non-transferable licence to use the plugin under the licence type you bought from JetBrains:</p>
+<ul>
+<li><strong>Personal:</strong> for one individual, as JetBrains Marketplace defines personal licences.</li>
+<li><strong>Commercial:</strong> bought by an organization for its users, limited to the number of users in the purchase confirmation.</li>
+<li><strong>Trial:</strong> a free 30-day evaluation provided by JetBrains Marketplace. The plugin may stop working when it ends unless you buy a licence.</li>
+</ul>
+<p>A subscription licence lasts for the period you paid for. Fallback licence after a subscription ends: <span class="mark ph" title="Placeholder">[Fallback (perpetual) licence: none, or as JetBrains offers]</span>. Licence checks are done by your JetBrains IDE and JetBrains' licensing service, not DuelTech.</p>
+<h2 id="3-restrictions">3. Restrictions</h2>
+<p>Do not sell, rent, sublicense or share the plugin beyond your licence; get around licence checks or trial limits; reverse engineer, decompile or disassemble it except where the law allows regardless of this clause; or use it to break the law.</p>
+<h2 id="4-price-renewal-and-refunds">4. Price, renewal and refunds</h2>
+<p>Price is shown on JetBrains Marketplace <span class="mark ph" title="Placeholder">[Plugin price (plan says $29/year for plugin one, pending Duel)]</span>. Renewal, cancellation and refunds follow JetBrains' terms and refund policy.</p>
+<h2 id="5-privacy">5. Privacy</h2>
+<ul>
+<li>The plugin runs inside your IDE on your own computer. What it reads in your project stays on your computer.</li>
+<li><strong>The plugin sends no telemetry, usage statistics, crash reports or analytics</strong> to DuelTech or anyone else, and makes no network requests of its own. If that ever changes, we will update this page first and ask for your explicit permission before anything is sent.</li>
+<li>JetBrains may share sales and licence reports with us as its reseller terms allow. Card details stay with JetBrains.</li>
+<li><strong>Support:</strong> email <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> <span class="mark ph" title="Placeholder">[Public GitHub support repository (proven-port-support) — not created yet]</span>. We aim to answer critical issues within 2 business days and others within 5. Support emails are kept for 12 months after our last interaction <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Proven-Port support email retention 12 months</span>.</li>
+</ul>
+<h2 id="6-ownership-and-open-source">6. Ownership and open source</h2>
+<p>DuelTech owns the plugin. Open-source components keep their own licences, listed at <span class="mark ph" title="Placeholder">[Location of third-party open-source notices]</span>.</p>
+<h2 id="7-disclaimer-and-liability">7. Disclaimer and liability</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> EULA warranty disclaimer and liability cap subject to legal review</span></p>
+<p>THE PLUGIN IS PROVIDED "AS IS", WITH ALL FAULTS. JETBRAINS GIVES NO WARRANTY UNDER THIS EULA. TO THE FULLEST EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR INDIRECT OR CONSEQUENTIAL DAMAGES OR LOST PROFITS OR DATA, AND OUR TOTAL LIABILITY IS LIMITED TO THE FEES YOU PAID FOR THE PLUGIN IN THE 12 MONTHS BEFORE THE CLAIM <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Proven-Port liability cap 12 months of fees (earlier draft left 3 vs 12 open)</span>.</p>
+<h2 id="8-ending-law-and-updates">8. Ending, law and updates</h2>
+<p>Your licence ends when your subscription or trial ends, or if you break this EULA; then uninstall the plugin. Updates are covered by this EULA unless they come with new terms. Florida law governs, as set out in the <a href="/legal/terms#13-law-and-disputes">Terms of Service</a>. Export and sanctions laws apply.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag ph">Placeholder</span> First plugin&#x27;s name and function</li><li><span class="tag lr">Subject to legal review</span> JetBrains advises that a plugin EULA be reviewed by a qualified attorney before publication</li><li><span class="tag ph">Placeholder</span> Fallback (perpetual) licence: none, or as JetBrains offers</li><li><span class="tag ph">Placeholder</span> Plugin price (plan says $29/year for plugin one, pending Duel)</li><li><span class="tag ph">Placeholder</span> Public GitHub support repository (proven-port-support) — not created yet</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Proven-Port support email retention 12 months</li><li><span class="tag ph">Placeholder</span> Location of third-party open-source notices</li><li><span class="tag lr">Subject to legal review</span> EULA warranty disclaimer and liability cap subject to legal review</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Proven-Port liability cap 12 months of fees (earlier draft left 3 vs 12 open)</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

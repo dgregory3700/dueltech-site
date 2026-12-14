@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>LuaTag STEM — Terms and Privacy | DuelTech</title>
+  <meta name="description" content="FERPA rule, veraPDF scope, page-pack terms and privacy details for LuaTag STEM." />
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
+<h1 id="luatag-stem">LuaTag STEM</h1>
+<p><strong>Product terms and privacy details</strong> · Last updated December 14, 2026 · Site: luatag.dueltech.io</p>
+<p>LuaTag STEM converts instructors' STEM PDFs (syllabi, slides, problem sets, solution keys) into accessible PDF/UA-2 files with maths markup, and checks them with veraPDF. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
+<p><strong>Status:</strong> in preview. The production site shows a holding page. The PDF processing service is <strong>built but not switched on</strong>; in preview, uploads return a sample result and are not stored or forwarded.</p>
+<h2 id="1-no-student-records-ferpa">1. No student records (FERPA)</h2>
+<p>Upload <strong>only</strong> blank instructor materials: syllabi, lecture slides, blank problem sets or ungraded solution keys. <strong>Never upload student names, student IDs, rosters, grades or student work.</strong> You must confirm this with a checkbox before every upload. Uploading student education records breaks these terms.</p>
+<h2 id="2-technical-check-not-a-legal-guarantee">2. Technical check, not a legal guarantee</h2>
+<p>LuaTag STEM produces PDF/UA-2 (ISO 14289-2) files, a machine-check report from <code>verapdf --flavour ua2</code>, Canvas-ready MathML HTML and an equation spot-check sheet. <strong>Passing automated ISO 14289-2 checks is not legal advice and is not a guarantee that your institution complies with ADA Title II, Section 504 or any other law.</strong> Before giving materials to students, the instructor must review the maths notation, reading order and figure descriptions using the spot-check sheet.</p>
+<h2 id="3-how-processing-works-once-enabled">3. How processing works (once enabled)</h2>
+<ul>
+<li>You upload a PDF (up to 15 MB; 2 pages on a free preview; up to 200 pages per paid job, within your pack balance) over HTTPS.</li>
+<li>A short-lived AWS Lambda process renders pages to images in a private temporary folder, sends page and equation images to OpenAI (with storage turned off) or Anthropic as a fallback, compiles the result and validates it.</li>
+<li>At the end of every run the temporary files are overwritten and deleted, within at most 15 minutes. Your PDF is not saved to cloud storage or our database.</li>
+<li>We block LaTeX commands that could read or write files or run programs, and reject such files.</li>
+</ul>
+<h2 id="4-page-packs-and-payment">4. Page packs and payment</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Price</th>
+<th>Pack</th>
+<th>Valid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$29</td>
+<td>Single course: 75 pages</td>
+<td>12 months</td>
+</tr>
+<tr>
+<td>$129</td>
+<td>Department: 400 shared pages, with a shareable department code</td>
+<td>12 months</td>
+</tr>
+<tr>
+<td>$299</td>
+<td>Coordinator: 1,200 shared pages, with a shareable code</td>
+<td>12 months</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>No automatic renewal.</strong> Each pack is a one-time prepaid purchase.</li>
+<li>Pay by card or university P-Card through Stripe Checkout, or request a <strong>Net-30 invoice</strong> with your university PO number (Stripe-hosted invoice, payable by ACH or card). Pages activate when payment clears.</li>
+<li><strong>Failed conversions:</strong> if a document still fails veraPDF after two automatic repair passes, its pages are returned to your pack balance automatically.</li>
+<li><strong>Cash refunds of unused packs:</strong> <span class="mark ph" title="Placeholder">[Cash-refund policy for unused LuaTag page packs]</span></li>
+<li>We do not sign custom university vendor contracts, redlines or indemnity riders for these packs; purchases are under these published terms.</li>
+</ul>
+<h2 id="5-data-we-process">5. Data we process</h2>
+<ul>
+<li>The FERPA checkbox, your layout choice and the uploaded PDF (which may show the instructor's name, course and institution).</li>
+<li><strong>Checkout:</strong> buyer email, P-Card or card billing details (held by Stripe), and an optional university, department, PO or cost-center field.</li>
+<li><strong>Net-30 invoice:</strong> accounts-payable email, institution, department, pack and PO number, stored on a Stripe customer and invoice.</li>
+<li><strong>Pack ledger (once enabled):</strong> a hashed access code, Stripe session ID, pack tier, pages bought and used, the FERPA confirmation, and issue and expiry dates. No document content.</li>
+</ul>
+<p><strong>Retention:</strong> uploaded files — deleted at the end of each run (at most 15 minutes). Pack ledger after expiry <span class="mark ph" title="Placeholder">[Retention of expired LuaTag pack ledger rows]</span>. Invoices and payments 7 years <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 7-year financial retention</span>.</p>
+<h2 id="6-liability">6. Liability</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Fee-capped liability subject to legal review</span></p>
+<p>Provided "as is". Our total liability is limited to the pack fee you paid ($29, $129 or $299). Other limits in the <a href="/legal/terms#11-limit-of-liability">Terms of Service</a> also apply.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag ph">Placeholder</span> Cash-refund policy for unused LuaTag page packs</li><li><span class="tag ph">Placeholder</span> Retention of expired LuaTag pack ledger rows</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 7-year financial retention</li><li><span class="tag lr">Subject to legal review</span> Fee-capped liability subject to legal review</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
