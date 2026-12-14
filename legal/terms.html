@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Terms of Service | DuelTech</title>
+  <meta name="description" content="The shared terms for using DuelTech websites, tools, apps and plugins." />
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
+<h1 id="terms-of-service">Terms of Service</h1>
+<p><strong>Last updated:</strong> December 14, 2026 · <strong>Effective:</strong> <span class="mark ph" title="Placeholder">[Effective date — set when Duel approves publication]</span></p>
+<p>These terms are an agreement between you and <strong>Duel Gregory d/b/a DuelTech</strong>, a sole proprietor based in Florida, USA ("DuelTech", "we", "us"). They apply to dueltech.io and to every DuelTech product listed on the <a href="/legal/">legal hub</a>. When the planned Florida limited liability company is formed it will take over these terms as operator, and we will update this page.</p>
+<p>By using a DuelTech page, tool, app or plugin, or by buying from us, you accept these terms. If you use a product for a business, you confirm that you can accept these terms for that business.</p>
+<p>Contact: <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> · Notice address: <span class="mark ph" title="Placeholder">[Mailing and notice address — not decided]</span></p>
+<h2 id="1-how-the-documents-fit-together">1. How the documents fit together</h2>
+<ol>
+<li><strong>These Terms</strong> apply to every product.</li>
+<li><strong>The product section</strong> for the product you use (for example the <a href="/legal/forgerescue">ForgeRescue EULA</a> or the <a href="/legal/certifyace">CertifyACE terms</a>) adds rules for that product. Where it conflicts with these Terms, the product section wins for that product.</li>
+<li><strong>A signed agreement</strong> with DuelTech wins over both where it expressly conflicts with them. Today the signed agreements are:
+   - <strong>Clause-to-Cash:</strong> a mutual NDA, signed before any document is shared, and a contingency engagement letter that sets scope, fee, roles and confidentiality. Summary on the <a href="/legal/clause-to-cash">Clause-to-Cash page</a>.
+   - <strong>EPR Compliance Concierge:</strong> an engagement letter for filing and managed-compliance work. Summary on the <a href="/legal/epr-compliance-concierge">EPR page</a>.</li>
+</ol>
+<p>Signed agreements are not published here. Duel reviews and signs each one individually. A checkbox or sign-off line inside a tool's own output does not create a signed agreement with DuelTech.
+4. <strong>Marketplace terms.</strong> When you buy through Atlassian Marketplace, JetBrains Marketplace, the Wix App Market, Etsy or Slant 3D, that platform's terms govern the purchase, billing, tax and refunds, alongside these Terms and the product section.</p>
+<p>Our <a href="/legal/privacy">Privacy Policy</a> explains how we handle personal information.</p>
+<h2 id="2-who-may-use-our-products">2. Who may use our products</h2>
+<p>Our products are for businesses, developers, instructors and adults (18+). You must give accurate information when you buy or contact us.</p>
+<h2 id="3-your-files-and-content">3. Your files and content</h2>
+<ul>
+<li><strong>You keep ownership</strong> of everything you put into our products: files, artwork, data, settings.</li>
+<li>You confirm you have the right to use and share it, including any confidentiality obligations to others.</li>
+<li>You give us permission to process it only to provide the product to you.</li>
+<li><strong>Do not upload</strong> information a product section forbids, and never upload sensitive personal information such as student education records, health records, government IDs or card numbers.</li>
+<li>Where a product works in your browser or inside your own software, your content stays with you and you are responsible for your own copies and backups.</li>
+</ul>
+<h2 id="4-acceptable-use">4. Acceptable use</h2>
+<p>Do not: break the law with our products; upload malware or try to break, overload or get around security, plan limits, licence checks or usage limits; copy, resell, sublicense or reverse engineer our software except where the law allows it regardless of this clause; or use our products to infringe anyone's rights.</p>
+<h2 id="5-prices-payment-and-renewal">5. Prices, payment and renewal</h2>
+<ul>
+<li>Prices are in US dollars and shown before you pay. Tax is added where it applies.</li>
+<li><strong>Where DuelTech sells directly,</strong> Stripe processes payment and issues receipts. Checkout is switched on product by product; a product without checkout cannot be bought yet.</li>
+<li><strong>Subscriptions</strong> renew automatically each period until you cancel. We show the price and renewal terms before you buy and ask for your clear consent to renewal.</li>
+<li><strong>Cancelling</strong> stops future renewals. You keep access until the end of the period you paid for. We do not give routine partial-period refunds, unless the law or a product section says otherwise.</li>
+<li><strong>Cancellation method.</strong> Through the Stripe customer portal link in your receipt, or by email to <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> before the next renewal <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Stripe customer portal plus email fallback applied hub-wide (approved for Striping and DTF; CertifyACE Watchlist method was open)</span>.</li>
+<li><strong>Refunds.</strong> Each product section states its refund rule. Where none is stated, you may ask for a full refund within 30 days of a charge if we cannot deliver what the product page advertised <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 30-day &quot;could not deliver&quot; refund window used as the hub-wide fallback (approved for Box/Striping/DTF)</span>. This does not limit any refund right the law gives you.</li>
+<li><strong>Price changes</strong> apply from your next billing period, with at least 30 days' notice for subscriptions <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 30 days&#x27; notice of price changes</span>.</li>
+<li><strong>Marketplace purchases</strong> are billed, renewed, cancelled and refunded by the marketplace.</li>
+</ul>
+<h2 id="6-previews-demos-and-changes">6. Previews, demos and changes</h2>
+<p>Some products are labelled as demos, previews or pilots. They may change, pause or stop. Features described as "once enabled" or "being connected" are not available yet. We will not remove a core paid feature during a period you have already paid for without refunding the unused part.</p>
+<h2 id="7-not-professional-advice">7. Not professional advice</h2>
+<p>Our products are software and document-preparation tools. <strong>They are not legal, tax, accounting, engineering, safety, customs or regulatory advice</strong>, and using them does not create a lawyer–client or other professional relationship. You make the final decisions: you check results against your source documents, approve what you file, send, print, manufacture or bid, and remain responsible for your own compliance. Product sections spell out who is responsible for what.</p>
+<h2 id="8-our-software-and-content">8. Our software and content</h2>
+<p>DuelTech owns its products, websites and content. We give you a limited, non-exclusive, non-transferable right to use a product for its purpose while you have access to it. Open-source components keep their own licences.</p>
+<h2 id="9-third-party-services">9. Third-party services</h2>
+<p>Our products rely on third parties (for example Vercel, Stripe, the marketplaces and AI providers listed in the Privacy Policy). Their services are governed by their own terms, and we are not responsible for their outages or acts.</p>
+<h2 id="10-disclaimer">10. Disclaimer</h2>
+<p>EXCEPT WHERE A PRODUCT SECTION OR SIGNED AGREEMENT SAYS OTHERWISE, OUR PRODUCTS ARE PROVIDED "AS IS" AND "AS AVAILABLE". TO THE FULLEST EXTENT THE LAW ALLOWS, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. WE DO NOT PROMISE ANY BUSINESS RESULT, RECOVERY, SAVING, FILING ACCEPTANCE, BID OUTCOME OR UNINTERRUPTED, ERROR-FREE OPERATION.</p>
+<h2 id="11-limit-of-liability">11. Limit of liability</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Liability cap and exclusions are drafting positions subject to legal review</span></p>
+<p>TO THE FULLEST EXTENT THE LAW ALLOWS:</p>
+<ul>
+<li>WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE, DATA OR BUSINESS, MANUFACTURING OR PRINTING LOSSES, OR UNSUCCESSFUL BIDS;</li>
+<li>OUR TOTAL LIABILITY FOR ALL CLAIMS ABOUT A PRODUCT IS LIMITED TO THE FEES YOU PAID US FOR THAT PRODUCT IN THE 12 MONTHS BEFORE THE CLAIM, UNLESS ITS PRODUCT SECTION SETS A DIFFERENT CAP <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 12-month-fees cap as the hub-wide default</span>.</li>
+</ul>
+<p>Some places do not allow these limits. There they apply only as far as the law allows, and nothing here limits rights you have that cannot be waived.</p>
+<h2 id="12-suspension-and-ending">12. Suspension and ending</h2>
+<p>You can stop using a product at any time. We may suspend or end your access if you break these terms or if we stop offering a product. If we stop offering a paid product, we will give notice where we can and refund any unused prepaid period.</p>
+<p>Sections 3, 7, 8, 10, 11 and 13 continue after your access ends.</p>
+<h2 id="13-law-and-disputes">13. Law and disputes</h2>
+<p><span class="mark lr"><b>Subject to legal review:</b> Choice of law and venue subject to legal review</span></p>
+<p>These terms are governed by the laws of the State of Florida, USA, without regard to conflict-of-law rules. Courts in <span class="mark ph" title="Placeholder">[Florida county for venue]</span>, Florida have exclusive jurisdiction, unless consumer law where you live gives you the right to bring a claim in your local courts.</p>
+<h2 id="14-changes-and-general-terms">14. Changes and general terms</h2>
+<p>We may update these terms. We will post the new version here with a new date and, for important changes to a paid product, tell you before they take effect. These terms, the product section and any signed agreement are the whole agreement about the product. If any part is unenforceable, the rest stays in force. You may not transfer your rights under these terms without our consent. We may transfer them to the planned DuelTech LLC.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag ph">Placeholder</span> Effective date — set when Duel approves publication</li><li><span class="tag ph">Placeholder</span> Mailing and notice address — not decided</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Stripe customer portal plus email fallback applied hub-wide (approved for Striping and DTF; CertifyACE Watchlist method was open)</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 30-day &quot;could not deliver&quot; refund window used as the hub-wide fallback (approved for Box/Striping/DTF)</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 30 days&#x27; notice of price changes</li><li><span class="tag lr">Subject to legal review</span> Liability cap and exclusions are drafting positions subject to legal review</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 12-month-fees cap as the hub-wide default</li><li><span class="tag lr">Subject to legal review</span> Choice of law and venue subject to legal review</li><li><span class="tag ph">Placeholder</span> Florida county for venue</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
