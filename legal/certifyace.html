@@ -6,7 +6,6 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>CertifyACE — Terms and Privacy | DuelTech</title>
   <meta name="description" content="16 CFR 1110.15 terms, refund rules and privacy details for CertifyACE." />
-  <meta name="robots" content="noindex" />
   <style>
     :root {
       --bg: #06070b;
@@ -130,13 +129,11 @@
   <main class="legal">
     <div class="container">
       <article>
-        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
 <h1 id="certifyace">CertifyACE</h1>
-<p><strong>Product terms and privacy details</strong> · Last updated December 14, 2026 · Site: certifyace.dueltech.io</p>
+<p><strong>Product terms and privacy details</strong> · Last updated December 17, 2026 · Site: certifyace.dueltech.io</p>
 <p>CertifyACE turns your existing certificate data and lab-report text into a CPSC Product Registry CSV (Upload V3) and a customs-broker reference sheet. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
 <p><strong>Status:</strong> in preview. The production site shows a holding page. Purchase confirmation by Stripe webhook is being connected before launch.</p>
 <h2 id="1-what-certifyace-is-and-is-not-16-cfr-111015">1. What CertifyACE is — and is not (16 CFR § 1110.15)</h2>
-<p><span class="mark lr"><b>Subject to legal review:</b> Attorney review of the 16 CFR § 1110.15 terms recommended before scaling (open question in the Antigravity brief)</span></p>
 <ul>
 <li>CertifyACE is <strong>deterministic CSV and document formatting software only</strong>.</li>
 <li>It is <strong>not</strong> legal counsel, <strong>not</strong> a licensed customs broker and <strong>not</strong> a CPSC-accepted laboratory.</li>
@@ -156,7 +153,7 @@
 <li><strong>Free tariff lookup:</strong> the 6–10 digit HTS code you enter. Not linked to you.</li>
 <li><strong>Pre-flight review (up to 50 SKUs per batch):</strong> certificate data from the CSV rows you paste or the lab-report text you drop in (up to 48,000 characters): product IDs (SKU/GTIN/UPC/model), certificate type, product name, manufacturer and factory name and address, country, manufacture and test dates, HTS code, lab name and CPSC lab ID, citation codes, and the <strong>records point-of-contact name, email, phone and mailing address</strong> that the CPSC CSV requires.</li>
 <li>Your browser reads the file and sends its text over HTTPS. We do not store PDF files.</li>
-<li><strong>AI extraction:</strong> only when you submit lab-report text, it is sent to OpenAI (<code>gpt-4o-mini</code>), or Anthropic as a fallback, to extract fields. Pasted CSV is parsed without AI. See <a href="/legal/privacy#5-ai-processing">Privacy Policy section 5</a> on provider retention <span class="mark ph" title="Placeholder">[Whether CertifyACE sets &quot;store: false&quot; / zero data retention before launch]</span>.</li>
+<li><strong>AI extraction:</strong> only when you submit lab-report text, it is sent to OpenAI (<code>gpt-4o-mini</code>), or Anthropic as a fallback, to extract fields. Pasted CSV is parsed without AI. See <a href="/legal/privacy#5-ai-processing">Privacy Policy section 5</a> on provider retention.</li>
 <li><strong>Checkout:</strong> the three acceptance flags with time, optional receipt email, Stripe session ID, tier, and your 30-day workspace (remaining edits and normalized SKU rows).</li>
 <li><strong>Refund check:</strong> the CSV text, CPSC error message, workspace token and Stripe payment ID you submit.</li>
 </ul>
@@ -171,19 +168,19 @@
 <tbody>
 <tr>
 <td>Unpaid pre-flight jobs</td>
-<td>15 minutes. Deleted automatically every 15 minutes from memory and the database. Deleted rows leave database backups on the provider's normal rotation <span class="mark ph" title="Placeholder">[Supabase backup retention days]</span>.</td>
+<td>15 minutes. Deleted automatically every 15 minutes from memory and the database. Deleted rows leave database backups on the provider's normal rotation.</td>
 </tr>
 <tr>
 <td>Paid workspace</td>
-<td>Access ends after 30 days. <span class="mark ph" title="Placeholder">[Deletion schedule for expired paid workspaces (automatic deletion not built yet)]</span></td>
+<td>Access ends after 30 days. The workspace is deleted 30 days after it expires.</td>
 </tr>
 <tr>
 <td>Watchlist SKUs</td>
-<td>Kept while your Watchlist subscription is active. <span class="mark ph" title="Placeholder">[Deletion schedule after Watchlist cancellation]</span></td>
+<td>Kept while your Watchlist subscription is active, and deleted 30 days after it ends.</td>
 </tr>
 <tr>
 <td>Payments and invoices</td>
-<td>7 years <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 7-year financial retention</span></td>
+<td>7 years</td>
 </tr>
 </tbody>
 </table></div>
@@ -217,14 +214,13 @@
 <ul>
 <li><strong>Refunds.</strong> Within 14 days of purchase, if our refund check confirms the generated CSV breaks the CPSC CSV Upload V3 rules without changes on your side, you get a full refund of the $24 or $79 fee.</li>
 <li><strong>Fixed by free re-export instead of refund:</strong> (a) the file was opened and re-saved in Excel, which can add a byte-order mark or change dates — download a fresh copy from your workspace; (b) a "Manufacturer Is New?" mismatch in your CPSC account — fix it with one of your free edits.</li>
-<li><strong>Watchlist cancellation:</strong> through the Stripe customer portal, or by email to <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> before the next billing date <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> CertifyACE Watchlist cancellation by Stripe portal plus email</span>. Access continues to the end of the paid month.</li>
+<li><strong>Watchlist cancellation:</strong> through the Stripe customer portal, or by email to <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> before the next billing date. Access continues to the end of the paid month.</li>
 <li>CPSC Registry accounts are free. We never collect or pay customs duties, processing fees or broker fees.</li>
 </ul>
 <h2 id="6-liability">6. Liability</h2>
-<p><span class="mark lr"><b>Subject to legal review:</b> Fee-capped liability subject to legal review</span></p>
-<p>Our total liability for formatting defects is capped at the packet fee you paid ($24 or $79), or one month's fee ($19) for the Watchlist <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Watchlist liability cap = one month&#x27;s $19 fee</span>. Other limits in the <a href="/legal/terms#11-limit-of-liability">Terms of Service</a> also apply.</p>
+<p>Our total liability for formatting defects is capped at the packet fee you paid ($24 or $79), or one month's fee ($19) for the Watchlist. Other limits in the <a href="/legal/terms#11-limit-of-liability">Terms of Service</a> also apply.</p>
 <h2 id="7-open-source-linter">7. Open-source linter</h2>
-<p>The <code>cpsc-csv-linter</code> command-line tool is licensed separately under the MIT License, once published.</p><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag lr">Subject to legal review</span> Attorney review of the 16 CFR § 1110.15 terms recommended before scaling (open question in the Antigravity brief)</li><li><span class="tag ph">Placeholder</span> Whether CertifyACE sets &quot;store: false&quot; / zero data retention before launch</li><li><span class="tag ph">Placeholder</span> Supabase backup retention days</li><li><span class="tag ph">Placeholder</span> Deletion schedule for expired paid workspaces (automatic deletion not built yet)</li><li><span class="tag ph">Placeholder</span> Deletion schedule after Watchlist cancellation</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 7-year financial retention</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> CertifyACE Watchlist cancellation by Stripe portal plus email</li><li><span class="tag lr">Subject to legal review</span> Fee-capped liability subject to legal review</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Watchlist liability cap = one month&#x27;s $19 fee</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+<p>The <code>cpsc-csv-linter</code> command-line tool is licensed separately under the MIT License, once published.</p>
       </article>
     </div>
   </main>

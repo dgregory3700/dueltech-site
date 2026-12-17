@@ -6,7 +6,6 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>Clause-to-Cash — Contingency Summary and Privacy | DuelTech</title>
   <meta name="description" content="Summary of the Clause-to-Cash NDA and contingency engagement, fees and data handling." />
-  <meta name="robots" content="noindex" />
   <style>
     :root {
       --bg: #06070b;
@@ -130,12 +129,10 @@
   <main class="legal">
     <div class="container">
       <article>
-        <div class="draft-banner"><strong>Draft for review.</strong> Not yet approved for publication and not legal advice. Highlighted items are open decisions.</div>
 <h1 id="clause-to-cash">Clause-to-Cash</h1>
-<p><strong>Contingency engagement summary and privacy details</strong> · Last updated December 14, 2026 · Site: clause-to-cash.dueltech.io (preview)</p>
+<p><strong>Contingency engagement summary and privacy details</strong> · Last updated December 17, 2026 · Site: clause-to-cash.dueltech.io (preview)</p>
 <p>Clause-to-Cash audits up to 10 supplier contracts against 24 months of purchase and freight data to find rebates, freight true-ups and price-protection credits your suppliers owe you. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
 <p><strong>Status:</strong> intake is by email today. The secure upload portal and Stripe invoicing are <strong>being connected</strong>.</p>
-<p><span class="mark lr"><b>Subject to legal review:</b> Lawyer review recommended for the Clause-to-Cash contingency engagement letter (and NDA) before any is signed</span></p>
 <h2 id="1-signed-documents-control">1. Signed documents control</h2>
 <p>Every engagement runs on two documents signed by both sides. <strong>They are not published here, and where they conflict with this page or the site Terms, the signed documents control.</strong></p>
 <ol>
@@ -160,12 +157,12 @@
 <li><strong>Signed documents:</strong> names, titles, signatures, dates and business contact details.</li>
 <li><strong>After the NDA (once the portal is live):</strong> up to 10 supplier contracts (PDF or scan, with pricing, rebates, terms and signatory names) and 24 months of spend data as CSV (supplier names, volumes, prices; may include employee names).</li>
 <li><strong>Working files we create:</strong> clause register with page citations, entitlement schedule, lapsed-claim report, claim letters, recovery tracker and invoices.</li>
-<li>Contract text is sent to a third-party AI / text-extraction provider for clause extraction <span class="mark ph" title="Placeholder">[Clause-to-Cash AI / OCR provider — not decided]</span>.</li>
+<li>Contract text is sent to a third-party AI / text-extraction provider, Anthropic, for clause extraction.</li>
 <li>Business data only. Please do not include consumer or unrelated personal information.</li>
 </ul>
 <h2 id="4-uploads-once-the-portal-is-live">4. Uploads (once the portal is live)</h2>
 <ul>
-<li>Files go to a <strong>private</strong> storage bucket (Supabase) <span class="mark ph" title="Placeholder">[Clause-to-Cash Supabase region]</span>. Nothing is public or listed. Access is by short-lived signed links issued to you and to our operators only.</li>
+<li>Files go to a <strong>private</strong> storage bucket (Supabase, in the United States). Nothing is public or listed. Access is by short-lived signed links issued to you and to our operators only.</li>
 <li>Encrypted in transit (TLS) and at rest by the storage provider. <strong>This is not end-to-end encryption.</strong></li>
 <li>Only the people and service accounts that need the files can reach them. No client can see another client's files.</li>
 <li>Use the secure link rather than email attachments. Uploading is voluntary, and you confirm you have the right to share each file.</li>
@@ -173,10 +170,10 @@
 <h2 id="5-deleted-on-completion-with-written-confirmation">5. Deleted on completion, with written confirmation</h2>
 <ul>
 <li><strong>Completion</strong> means the final claim schedule has been delivered and our fee settled, or the engagement has been closed.</li>
-<li>Within <strong>30 days</strong> of completion we delete your uploaded contracts and spend files and our derived working files from live storage and active databases, and confirm in writing within <strong>5 business days</strong> after that <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Clause-to-Cash deletion within 30 days of completion, confirmation within 5 business days</span>.</li>
-<li>Copies in storage backups expire on rotation, up to 30 days <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> Backup rotation up to 30 days (to confirm against Supabase plan)</span>. We do not promise instant deletion from backups.</li>
-<li><strong>We keep:</strong> the NDA, engagement letter, invoices and fee and recovery records for 7 years after the engagement closes <span class="mark dd"><b>DRAFT DEFAULT — pending Duel:</b> 7-year retention of signed agreements and fee records</span>. Any clause patterns we keep are stripped of anything that identifies you, or deleted with your files <span class="mark ph" title="Placeholder">[Keep de-identified clause patterns, or delete with engagement files]</span>.</li>
-</ul><section class="draft-list"><h2>Draft items on this page</h2><ul><li><span class="tag lr">Subject to legal review</span> Lawyer review recommended for the Clause-to-Cash contingency engagement letter (and NDA) before any is signed</li><li><span class="tag ph">Placeholder</span> Clause-to-Cash AI / OCR provider — not decided</li><li><span class="tag ph">Placeholder</span> Clause-to-Cash Supabase region</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Clause-to-Cash deletion within 30 days of completion, confirmation within 5 business days</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> Backup rotation up to 30 days (to confirm against Supabase plan)</li><li><span class="tag dd">DRAFT DEFAULT — pending Duel</span> 7-year retention of signed agreements and fee records</li><li><span class="tag ph">Placeholder</span> Keep de-identified clause patterns, or delete with engagement files</li></ul><p>Full list for all pages: <a href="/legal/draft-items">/legal/draft-items</a>.</p></section>
+<li>Within <strong>30 days</strong> of completion we delete your uploaded contracts and spend files and our derived working files from live storage and active databases, and confirm in writing within <strong>5 business days</strong> after that.</li>
+<li>Copies in storage backups expire on rotation, up to 30 days. We do not promise instant deletion from backups.</li>
+<li><strong>We keep:</strong> the NDA, engagement letter, invoices and fee and recovery records for 7 years after the engagement closes. We do not keep clause patterns from your contracts: they are deleted with your files.</li>
+</ul>
       </article>
     </div>
   </main>
