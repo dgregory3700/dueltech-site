@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Clause-to-Cash — Contingency Summary and Privacy | DuelTech</title>
+  <meta name="description" content="Summary of the Clause-to-Cash NDA and contingency engagement, fees and data handling." />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+<h1 id="clause-to-cash">Clause-to-Cash</h1>
+<p><strong>Contingency engagement summary and privacy details</strong> · Last updated December 17, 2026 · Site: clause-to-cash.dueltech.io (preview)</p>
+<p>Clause-to-Cash audits up to 10 supplier contracts against 24 months of purchase and freight data to find rebates, freight true-ups and price-protection credits your suppliers owe you. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
+<p><strong>Status:</strong> intake is by email today. The secure upload portal and Stripe invoicing are <strong>being connected</strong>.</p>
+<h2 id="1-signed-documents-control">1. Signed documents control</h2>
+<p>Every engagement runs on two documents signed by both sides. <strong>They are not published here, and where they conflict with this page or the site Terms, the signed documents control.</strong></p>
+<ol>
+<li><strong>Mutual NDA.</strong> Signed electronically before any document is shared. No documents move on a handshake. It covers mutual confidentiality, use only for the audit, permitted recipients (our staff, advisers and processors under equal obligations, including our processing tools and AI provider), standard exclusions, term, return or deletion, no licence or IP transfer, and no obligation to proceed.</li>
+<li><strong>Contingency engagement letter.</strong> Signed by DuelTech and countersigned by you. It sets the terms summarized below, plus invoicing and payment terms, term and termination, a liability cap, a no-legal-or-tax-advice disclaimer, governing law and e-signature validity.</li>
+</ol>
+<p>The operator signing these documents is Duel Gregory d/b/a DuelTech, a sole proprietor. <strong>If you sign before the planned DuelTech LLC is formed, your agreement is with Duel Gregory personally</strong>, and we will tell you when the LLC takes over.</p>
+<h2 id="2-summary-of-the-engagement">2. Summary of the engagement</h2>
+<ul>
+<li><strong>Scope:</strong> one audit of up to 10 supplier contracts and 24 months of purchase and freight data, covering three clause types only: annual volume rebates, freight rate-card true-ups and price protection.</li>
+<li><strong>Fee:</strong> free to start, no card required. <strong>20% of verified credits or refunds actually recovered.</strong> Nothing is owed if nothing is recovered. No subscription.</li>
+<li><strong>Credits instead of cash:</strong> where a supplier pays by credit against future invoices, our fee is invoiced when you confirm the offset. The engagement letter says so in advance.</li>
+<li><strong>Collection:</strong> you collect from your supplier directly. We invoice our 20% (through Stripe, once connected) after the recovery is verified. Payment terms are in the engagement letter.</li>
+<li><strong>Roles:</strong> we prepare the clause register, entitlement schedule and draft claim letters. <strong>You approve every claim schedule before anything is sent, and you send claim letters from your own domain.</strong> You own the supplier relationship. DuelTech reviews the first two schedules for each client and any line above $2,000.</li>
+<li><strong>No guarantee:</strong> we do not promise any recovery or amount. Results depend on the documents and data you provide; every finding cites the clause text and page.</li>
+<li><strong>Confidentiality screen:</strong> contracts that forbid third-party review are excluded, or covered by a limited-scope addendum. We will never ask you to breach a contract.</li>
+<li><strong>Not legal or tax advice.</strong></li>
+</ul>
+<h2 id="3-data-we-handle">3. Data we handle</h2>
+<ul>
+<li><strong>Before the NDA:</strong> contact name, business email, company, role and correspondence.</li>
+<li><strong>Signed documents:</strong> names, titles, signatures, dates and business contact details.</li>
+<li><strong>After the NDA (once the portal is live):</strong> up to 10 supplier contracts (PDF or scan, with pricing, rebates, terms and signatory names) and 24 months of spend data as CSV (supplier names, volumes, prices; may include employee names).</li>
+<li><strong>Working files we create:</strong> clause register with page citations, entitlement schedule, lapsed-claim report, claim letters, recovery tracker and invoices.</li>
+<li>Contract text is sent to a third-party AI / text-extraction provider, Anthropic, for clause extraction.</li>
+<li>Business data only. Please do not include consumer or unrelated personal information.</li>
+</ul>
+<h2 id="4-uploads-once-the-portal-is-live">4. Uploads (once the portal is live)</h2>
+<ul>
+<li>Files go to a <strong>private</strong> storage bucket (Supabase, in the United States). Nothing is public or listed. Access is by short-lived signed links issued to you and to our operators only.</li>
+<li>Encrypted in transit (TLS) and at rest by the storage provider. <strong>This is not end-to-end encryption.</strong></li>
+<li>Only the people and service accounts that need the files can reach them. No client can see another client's files.</li>
+<li>Use the secure link rather than email attachments. Uploading is voluntary, and you confirm you have the right to share each file.</li>
+</ul>
+<h2 id="5-deleted-on-completion-with-written-confirmation">5. Deleted on completion, with written confirmation</h2>
+<ul>
+<li><strong>Completion</strong> means the final claim schedule has been delivered and our fee settled, or the engagement has been closed.</li>
+<li>Within <strong>30 days</strong> of completion we delete your uploaded contracts and spend files and our derived working files from live storage and active databases, and confirm in writing within <strong>5 business days</strong> after that.</li>
+<li>Copies in storage backups expire on rotation, up to 30 days. We do not promise instant deletion from backups.</li>
+<li><strong>We keep:</strong> the NDA, engagement letter, invoices and fee and recovery records for 7 years after the engagement closes. We do not keep clause patterns from your contracts: they are deleted with your files.</li>
+</ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

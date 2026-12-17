@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Privacy Policy | DuelTech</title>
+  <meta name="description" content="How DuelTech collects, uses, keeps and deletes personal information across all DuelTech products." />
+  <style>
+    :root {
+      --bg: #06070b;
+      --text: #f4f7fb;
+      --muted: #a8b0c2;
+      --line: rgba(255,255,255,0.08);
+      --blue: #2563eb;
+      --blue-2: #3b82f6;
+      --violet: #7c3aed;
+      --shadow: 0 18px 50px rgba(0,0,0,0.35);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.20), transparent 28%),
+        radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+        linear-gradient(180deg, #05060a 0%, #090b12 100%);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(6, 7, 11, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.18);
+      flex: 0 0 auto;
+    }
+    .brand-text { min-width: 0; }
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: 0.98rem; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: white; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .legal { padding: 56px 0 40px; }
+    .legal article { max-width: 760px; }
+    .legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
+    .legal .effective { color: var(--muted); margin: 0 0 32px; }
+    .legal p { color: #c3cbdc; font-size: 1.02rem; margin: 0 0 18px; }
+    .legal p strong { color: var(--text); }
+    .legal p a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer { padding: 26px 0 48px; color: var(--muted); }
+    .footer-shell {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding-top: 22px; border-top: 1px solid var(--line); font-size: 0.95rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 980px) {
+      .nav { flex-wrap: wrap; justify-content: space-between; padding: 14px 0; }
+      .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 16px; padding-top: 4px; }
+    }
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .site-header { position: static; }
+      .brand-text span { white-space: normal; }
+      .legal { padding-top: 32px; }
+      .footer-shell { flex-direction: column; }
+    }
+
+    .legal article { max-width: 820px; }
+    .legal h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.01em; }
+    .legal h3 { font-size: 1.08rem; margin: 24px 0 10px; }
+    .legal li { color: #c3cbdc; margin: 0 0 8px; }
+    .legal li strong, .legal td strong { color: var(--text); }
+    .legal a { color: #dce8ff; text-decoration: underline; text-underline-offset: 3px; }
+    .legal code { background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 5px; }
+    .tw { overflow-x: auto; margin: 0 0 20px; }
+    .legal table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    .legal th, .legal td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: #c3cbdc; }
+    .legal th { color: var(--text); background: rgba(255,255,255,0.04); }
+    .draft-banner { border: 1px solid #b45309; background: rgba(180,83,9,0.15); color: #fde68a; padding: 12px 16px; border-radius: 12px; margin: 0 0 28px; font-size: 0.95rem; }
+    .mark { border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+    .mark.ph { background: rgba(239,68,68,0.18); color: #fecaca; border: 1px dashed #ef4444; }
+    .mark.dd { background: rgba(234,179,8,0.15); color: #fde68a; border: 1px solid #a16207; }
+    .mark.lr { display: block; background: rgba(124,58,237,0.16); color: #ddd6fe; border: 1px solid #7c3aed; padding: 6px 10px; margin: 0 0 14px; }
+    .tag { font-size: 0.78rem; border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+    .tag.ph { background: rgba(239,68,68,0.25); } .tag.dd { background: rgba(234,179,8,0.25); } .tag.lr { background: rgba(124,58,237,0.3); }
+    .draft-list { margin-top: 44px; padding-top: 18px; border-top: 1px dashed #b45309; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="DuelTech home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>DuelTech</strong>
+          <span>Independent software studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/#goose">Project Goose</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:duel@dueltech.io">duel@dueltech.io</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container">
+      <article>
+<h1 id="privacy-policy">Privacy Policy</h1>
+<p><strong>Last updated:</strong> December 17, 2026 · <strong>Effective:</strong> December 17, 2026</p>
+<p>This policy explains what personal information DuelTech collects, why, who receives it, how long we keep it and how you can ask us to see, correct or delete it. It covers dueltech.io and every DuelTech product listed on the <a href="/legal/">legal hub</a>. Each product has its own section with the details that apply only to that product. If a product section and this policy differ, the product section is more specific and wins for that product.</p>
+<h2 id="1-who-we-are">1. Who we are</h2>
+<p>DuelTech is operated by <strong>Duel Gregory d/b/a DuelTech</strong>, a sole proprietor based in Florida, USA ("DuelTech", "we", "us"). When the planned Florida limited liability company is formed, it will take over as operator and we will update this policy.</p>
+<ul>
+<li>Email: <a href="mailto:duel@dueltech.io">duel@dueltech.io</a></li>
+<li>Mailing / notice address: 571 SW 141st Ave, Suite 308, Pembroke Pines, FL 33027, USA</li>
+</ul>
+<h2 id="2-the-short-version">2. The short version</h2>
+<ul>
+<li><strong>We do not sell or rent personal information.</strong> We do not use it for advertising.</li>
+<li>Our web pages have <strong>no analytics, advertising pixels or tracking cookies</strong> in their code today. If that changes, we will update this policy first.</li>
+<li>Several tools work <strong>entirely in your browser</strong> or <strong>inside your own software</strong> (your JetBrains IDE, your Atlassian Cloud site). In those cases your files do not reach us. Each product section says which.</li>
+<li>Payments are handled by Stripe or by the marketplace you buy through (Atlassian, JetBrains, Wix, Etsy, Slant 3D). <strong>We never receive or store full card numbers.</strong></li>
+<li>You can email us to see, correct or delete your information. See section 10.</li>
+</ul>
+<h2 id="3-information-we-collect">3. Information we collect</h2>
+<h3 id="everyone-who-visits-a-dueltech-page">Everyone who visits a DuelTech page</h3>
+<p>Our pages are hosted by Vercel. Like any web host, Vercel receives technical request data: your IP address, browser and device information (user-agent), the page requested, the time, and the response status. We do not add our own logging service. Vercel keeps these logs for a limited period under its own policies; we use the shortest retention our plan allows.</p>
+<h3 id="when-you-email-us">When you email us</h3>
+<p>Your name and email address, your organization and role if you give them, your message, and anything you choose to attach. Please do not email confidential files unless a product section asks for them; several products forbid it (see below).</p>
+<h3 id="when-you-buy-something">When you buy something</h3>
+<ul>
+<li><strong>Through Stripe (DuelTech is the seller):</strong> your name, email, billing address or postal code, the product or plan, transaction and invoice IDs, amounts, refunds and payment status. Stripe collects card and bank details directly. For university purchase orders, also the institution, department, accounts-payable email and PO number.</li>
+<li><strong>Through a marketplace (the marketplace is the seller or reseller):</strong> Atlassian, JetBrains, Wix, Etsy or Slant 3D handle checkout and send us only the order or licence records their terms allow (for example, organization name, licence status, order items and, for physical orders, the shipping details needed to fulfil it).</li>
+</ul>
+<h3 id="when-we-contact-businesses-outreach">When we contact businesses (outreach)</h3>
+<p>For some products we contact businesses and institutions using publicly listed business contact details: name, role, work email, organization, where we found the contact, email-verification status, replies and opt-outs. We send outreach only after Duel approves each batch. Opt-outs take effect immediately and we keep a minimal record so we never contact you again.</p>
+<h3 id="when-you-take-part-in-a-pilot-or-engagement">When you take part in a pilot or engagement</h3>
+<p>Pilot evidence (case and reviewer IDs, permission records, timings, results) and engagement records (signed documents, correspondence, invoices). Details are in each product section.</p>
+<h3 id="product-data">Product data</h3>
+<p>What each product processes (files, settings, uploaded text) is described in its section:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Where your working files go</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/legal/box-count-proof">Box Count Proof</a></td>
+<td>Stay in your browser. Nothing uploaded.</td>
+</tr>
+<tr>
+<td><a href="/legal/striping-quote-recheck">Striping Quote Recheck</a></td>
+<td>Stay in your browser. Nothing uploaded.</td>
+</tr>
+<tr>
+<td><a href="/legal/dtf-partial-reprint-sheet">DTF Partial Reprint Sheet</a></td>
+<td>Stay in your browser. Nothing uploaded.</td>
+</tr>
+<tr>
+<td><a href="/legal/forgerescue">ForgeRescue</a></td>
+<td>Stay inside your Atlassian Cloud site. Nothing sent to us.</td>
+</tr>
+<tr>
+<td><a href="/legal/certifyace">CertifyACE</a></td>
+<td>Sent to our server for processing; held briefly (see section).</td>
+</tr>
+<tr>
+<td><a href="/legal/specfit-cad">SpecFit CAD</a></td>
+<td>No file uploads. Model selections only.</td>
+</tr>
+<tr>
+<td><a href="/legal/luatag-stem">LuaTag STEM</a></td>
+<td>Instructor PDFs processed and discarded, once processing is enabled.</td>
+</tr>
+<tr>
+<td><a href="/legal/clause-to-cash">Clause-to-Cash</a></td>
+<td>Contracts and spend data, after a signed NDA.</td>
+</tr>
+<tr>
+<td><a href="/legal/epr-compliance-concierge">EPR Compliance Concierge</a></td>
+<td>Packaging and sales data you send us.</td>
+</tr>
+<tr>
+<td><a href="/legal/proven-port">Proven-Port</a></td>
+<td>Stay on your computer inside your IDE.</td>
+</tr>
+<tr>
+<td><a href="/legal/roadmap-rejects">Roadmap Rejects</a></td>
+<td>App settings and IDs held for your Wix site.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Business use only.</strong> Our products are for businesses, developers, instructors and adult hobbyists (18+). We do not ask for sensitive personal information (such as health records, student education records, government IDs or card numbers), and you must not upload it.</p>
+<h2 id="4-how-we-use-information">4. How we use information</h2>
+<p>We use personal information only to: provide the product you asked for; answer you; take payment, issue receipts and handle refunds; keep records the law requires; keep our services secure and prevent abuse; and, where Duel has approved outreach, contact businesses about a product (with an opt-out in every message).</p>
+<p>We do not sell or rent personal information, and we do not share it for cross-context behavioural advertising.</p>
+<h2 id="5-ai-processing">5. AI processing</h2>
+<p>Some products send limited text or images to an AI provider to extract or convert content: <a href="/legal/certifyace">CertifyACE</a> (lab-report text, only when you choose to paste or drop it) and, once its processing service is enabled, <a href="/legal/luatag-stem">LuaTag STEM</a> (page images of instructor PDFs). <a href="/legal/clause-to-cash">Clause-to-Cash</a> uses a model provider for contract text, once engagements start. The providers are OpenAI and Anthropic for CertifyACE and LuaTag STEM, and Anthropic for Clause-to-Cash.</p>
+<p>These providers do not train their models on API data under their commercial terms, but they may keep inputs for a limited period for abuse monitoring under their own policies. <strong>We have not confirmed zero-data-retention on our accounts</strong>, so we do not promise it.</p>
+<h2 id="6-who-receives-information">6. Who receives information</h2>
+<p>We share personal information only with the service providers below, who process it for us, and with marketplaces when you buy through them. We may also disclose information if the law requires it or to protect our rights in a dispute. "Once enabled" means the service is chosen but not switched on yet.</p>
+<h3 id="service-providers-process-data-for-us">Service providers (process data for us)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>What for</th>
+<th>Products</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vercel</td>
+<td>Web hosting and server functions</td>
+<td>All web products</td>
+<td>Active (United States)</td>
+</tr>
+<tr>
+<td>Google Workspace (Gmail)</td>
+<td>Our business mailbox, <code>duel@dueltech.io</code></td>
+<td>All</td>
+<td>Active</td>
+</tr>
+<tr>
+<td>Stripe</td>
+<td>Checkout, invoices, receipts, refunds</td>
+<td>CertifyACE, SpecFit CAD (web STL), LuaTag STEM; Box Count Proof, Striping, DTF, EPR, Clause-to-Cash once enabled</td>
+<td>Account active; checkout switches on as each product launches</td>
+</tr>
+<tr>
+<td>Supabase</td>
+<td>Database for short-lived jobs and usage counters; Clause-to-Cash file storage once enabled</td>
+<td>CertifyACE, SpecFit CAD, LuaTag STEM, Clause-to-Cash</td>
+<td>Active (US-East) for Antigravity products; Clause-to-Cash once enabled (United States)</td>
+</tr>
+<tr>
+<td>OpenAI, Anthropic</td>
+<td>AI extraction (see section 5)</td>
+<td>CertifyACE; LuaTag STEM once enabled</td>
+<td>Used by CertifyACE</td>
+</tr>
+<tr>
+<td>Amazon Web Services (Lambda)</td>
+<td>Short-lived PDF processing</td>
+<td>LuaTag STEM</td>
+<td>Once enabled (target US-East)</td>
+</tr>
+<tr>
+<td>Resend</td>
+<td>Transactional email (receipts, delivery links)</td>
+<td>CertifyACE; others once enabled</td>
+<td>Active for CertifyACE</td>
+</tr>
+<tr>
+<td>Atlassian Jira Service Management</td>
+<td>Support tickets</td>
+<td>ForgeRescue</td>
+<td>Active</td>
+</tr>
+<tr>
+<td>Slant 3D (Teleport)</td>
+<td>Printing and shipping physical parts for Etsy orders</td>
+<td>SpecFit CAD</td>
+<td>Once enabled</td>
+</tr>
+<tr>
+<td>Instantly, Bouncer</td>
+<td>Business outreach email and email verification</td>
+<td>CertifyACE, LuaTag STEM, Box Count Proof, Striping, DTF (approved batches only)</td>
+<td>No outreach sent yet</td>
+</tr>
+<tr>
+<td>E-signature provider (named here once chosen)</td>
+<td>Signing NDAs and engagement letters</td>
+<td>Clause-to-Cash, EPR</td>
+<td>Not chosen yet</td>
+</tr>
+<tr>
+<td>Our accountant / tax adviser</td>
+<td>Tax and accounting</td>
+<td>All (financial records only)</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>Roadmap Rejects app host, if any (named here before launch)</td>
+<td>App data storage</td>
+<td>Roadmap Rejects</td>
+<td>Not chosen yet</td>
+</tr>
+</tbody>
+</table></div>
+<p>We will update this list when providers change.</p>
+<h3 id="marketplaces-and-platforms-independent-their-own-privacy-policies-apply">Marketplaces and platforms (independent; their own privacy policies apply)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Role</th>
+<th>Product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Atlassian (Forge and Marketplace)</td>
+<td>Runs the app inside your Atlassian site; handles trials, billing, tax, refunds</td>
+<td>ForgeRescue</td>
+</tr>
+<tr>
+<td>JetBrains (Marketplace)</td>
+<td>Sells the plugin as reseller; licence checks, billing, tax, refunds</td>
+<td>Proven-Port</td>
+</tr>
+<tr>
+<td>Wix (App Market)</td>
+<td>Hosts the app frame on your site; billing and refunds</td>
+<td>Roadmap Rejects</td>
+</tr>
+<tr>
+<td>Etsy</td>
+<td>Marketplace, payments, tax and buyer messages, once our shop opens</td>
+<td>SpecFit CAD</td>
+</tr>
+<tr>
+<td>Slant 3D (Portals)</td>
+<td>External checkout, printing, shipping and returns for direct web physical orders, once enabled</td>
+<td>SpecFit CAD</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="7-cookies">7. Cookies</h2>
+<p>Our pages set no cookies of their own and run no analytics or advertising scripts. Marketplaces and Stripe Checkout set their own cookies on their own pages. If we ever add analytics or ad-conversion tags, we will update this section before they go live.</p>
+<h2 id="8-security">8. Security</h2>
+<p>Data travels over HTTPS (TLS). Our storage providers encrypt data at rest. Access is limited to the people and service accounts that need it. Uploads use private storage and short-lived signed links where a product supports uploads.</p>
+<p>We do <strong>not</strong> offer end-to-end or client-side encryption, and DuelTech does <strong>not</strong> hold SOC 2, ISO 27001 or similar certifications. No system is perfectly secure; if a breach affects your information we will tell you as the law requires.</p>
+<h2 id="9-how-long-we-keep-information">9. How long we keep information</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Record</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email and support correspondence</td>
+<td>12 months after our last interaction. ForgeRescue support tickets: see its section.</td>
+</tr>
+<tr>
+<td>Prospects who did not become customers</td>
+<td>Deleted after 90 days of inactivity, except a minimal opt-out record</td>
+</tr>
+<tr>
+<td>Marketing opt-outs</td>
+<td>A minimal record kept for as long as we do outreach, so we never contact you again</td>
+</tr>
+<tr>
+<td>Pilot evidence</td>
+<td>12 months after the pilot ends; genuinely anonymized totals may be kept</td>
+</tr>
+<tr>
+<td>Invoices, payments, refunds and tax records</td>
+<td>7 years after the end of the tax year</td>
+</tr>
+<tr>
+<td>Signed agreements</td>
+<td>7 years after the agreement ends</td>
+</tr>
+<tr>
+<td>Product data</td>
+<td>See each product section</td>
+</tr>
+<tr>
+<td>Provider backups</td>
+<td>Deleted records leave backups as they rotate out on the provider's normal schedule. We do not promise instant deletion from backups.</td>
+</tr>
+</tbody>
+</table></div>
+<p>We may keep records longer where the law requires it or while a dispute is unresolved.</p>
+<h2 id="10-your-choices-and-requests">10. Your choices and requests</h2>
+<p>You can ask us to <strong>see</strong> the personal information we hold about you, <strong>correct</strong> it, <strong>delete</strong> it, or send you a <strong>copy</strong>. Email <a href="mailto:duel@dueltech.io">duel@dueltech.io</a> with your request. We will:</p>
+<ol>
+<li>acknowledge it within 5 business days;</li>
+<li>confirm your identity (usually by asking you to reply from the email address we have on file);</li>
+<li>complete it within 30 calendar days of receiving it, or sooner where the law requires;</li>
+<li>confirm in writing, and explain anything we must keep (for example tax records or an opt-out record).</li>
+</ol>
+<p>Marketing opt-outs take effect immediately. If you bought through a marketplace, some records are held by that marketplace; we will point you to it.</p>
+<p><strong>EU, UK and California residents.</strong> You may have further rights under the GDPR, UK GDPR or the CCPA/CPRA, including the right to complain to your data protection authority. We do not sell or share personal information as those laws define it. We will not treat you differently for using your rights.</p>
+<h2 id="11-where-information-is-processed">11. Where information is processed</h2>
+<p>We are based in the United States, and our providers process data mainly in the United States. If you use our products from outside the US, your information will be transferred to the US. Where EU or UK law requires it, these transfers rely on our providers' Standard Contractual Clauses.</p>
+<h2 id="12-children">12. Children</h2>
+<p>Our products are not meant for children and we do not knowingly collect information from anyone under 18. LuaTag STEM forbids uploading student records of any age.</p>
+<h2 id="13-changes">13. Changes</h2>
+<p>We will post any change here with a new date. If a change affects how we use personal information you have already given us, we will tell you before it takes effect.</p>
+<h2 id="14-contact">14. Contact</h2>
+<p><a href="mailto:duel@dueltech.io">duel@dueltech.io</a> · Mailing / notice address: 571 SW 141st Ave, Suite 308, Pembroke Pines, FL 33027, USA</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div>© 2026 DuelTech</div>
+      <div class="footer-links">
+        <a href="/legal/">Legal</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
