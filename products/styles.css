@@ -305,6 +305,7 @@ a {
 
 .product-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
@@ -313,6 +314,7 @@ a {
 
 .pill {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   padding: 7px 12px;
   border-radius: 999px;
