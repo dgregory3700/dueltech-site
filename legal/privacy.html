@@ -130,7 +130,7 @@
     <div class="container">
       <article>
 <h1 id="privacy-policy">Privacy Policy</h1>
-<p><strong>Last updated:</strong> December 17, 2026 · <strong>Effective:</strong> December 17, 2026</p>
+<p><strong>Last updated:</strong> December 31, 2026 · <strong>Effective:</strong> December 17, 2026</p>
 <p>This policy explains what personal information DuelTech collects, why, who receives it, how long we keep it and how you can ask us to see, correct or delete it. It covers dueltech.io and every DuelTech product listed on the <a href="/legal/">legal hub</a>. Each product has its own section with the details that apply only to that product. If a product section and this policy differ, the product section is more specific and wins for that product.</p>
 <h2 id="1-who-we-are">1. Who we are</h2>
 <p>DuelTech is operated by <strong>Duel Gregory d/b/a DuelTech</strong>, a sole proprietor based in Florida, USA ("DuelTech", "we", "us"). When the planned Florida limited liability company is formed, it will take over as operator and we will update this policy.</p>
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td><a href="/legal/luatag-stem">LuaTag STEM</a></td>
-<td>Instructor PDFs processed and discarded, once processing is enabled.</td>
+<td>Instructor PDFs processed in temporary memory and discarded within 15 minutes.</td>
 </tr>
 <tr>
 <td><a href="/legal/clause-to-cash">Clause-to-Cash</a></td>
@@ -221,7 +221,7 @@
 <p>We use personal information only to: provide the product you asked for; answer you; take payment, issue receipts and handle refunds; keep records the law requires; keep our services secure and prevent abuse; and, where Duel has approved outreach, contact businesses about a product (with an opt-out in every message).</p>
 <p>We do not sell or rent personal information, and we do not share it for cross-context behavioural advertising.</p>
 <h2 id="5-ai-processing">5. AI processing</h2>
-<p>Some products send limited text or images to an AI provider to extract or convert content: <a href="/legal/certifyace">CertifyACE</a> (lab-report text, only when you choose to paste or drop it) and, once its processing service is enabled, <a href="/legal/luatag-stem">LuaTag STEM</a> (page images of instructor PDFs). <a href="/legal/clause-to-cash">Clause-to-Cash</a> uses a model provider for contract text, once engagements start. The providers are OpenAI and Anthropic for CertifyACE and LuaTag STEM, and Anthropic for Clause-to-Cash.</p>
+<p>Some products send limited text or images to an AI provider to extract or convert content: <a href="/legal/certifyace">CertifyACE</a> (lab-report text, only when you choose to paste or drop it) and <a href="/legal/luatag-stem">LuaTag STEM</a> (page and equation images of instructor PDFs). <a href="/legal/clause-to-cash">Clause-to-Cash</a> uses a model provider for contract text, once engagements start. The providers are OpenAI and Anthropic for CertifyACE and LuaTag STEM, and Anthropic for Clause-to-Cash.</p>
 <p>These providers do not train their models on API data under their commercial terms, but they may keep inputs for a limited period for abuse monitoring under their own policies. <strong>We have not confirmed zero-data-retention on our accounts</strong>, so we do not promise it.</p>
 <h2 id="6-who-receives-information">6. Who receives information</h2>
 <p>We share personal information only with the service providers below, who process it for us, and with marketplaces when you buy through them. We may also disclose information if the law requires it or to protect our rights in a dispute. "Once enabled" means the service is chosen but not switched on yet.</p>
@@ -244,7 +244,7 @@
 </tr>
 <tr>
 <td>Google Workspace (Gmail)</td>
-<td>Our business mailbox, <code>duel@dueltech.io</code></td>
+<td>Our business mailbox (<code>duel@dueltech.io</code>), including approved plain-text business outreach for CertifyACE and LuaTag STEM</td>
 <td>All</td>
 <td>Active</td>
 </tr>
@@ -252,7 +252,7 @@
 <td>Stripe</td>
 <td>Checkout, invoices, receipts, refunds</td>
 <td>CertifyACE, SpecFit CAD (web STL), LuaTag STEM; Box Count Proof, Striping, DTF, EPR, Clause-to-Cash once enabled</td>
-<td>Account active; checkout switches on as each product launches</td>
+<td>Active for CertifyACE, SpecFit CAD (web STL) and LuaTag STEM; switches on for others as each launches</td>
 </tr>
 <tr>
 <td>Supabase</td>
@@ -263,26 +263,26 @@
 <tr>
 <td>OpenAI</td>
 <td>AI extraction (see section 5)</td>
-<td>CertifyACE; LuaTag STEM once enabled</td>
-<td>Used by CertifyACE</td>
+<td>CertifyACE, LuaTag STEM</td>
+<td>Active for CertifyACE and LuaTag STEM</td>
 </tr>
 <tr>
 <td>Anthropic</td>
 <td>AI extraction (see section 5)</td>
-<td>CertifyACE (fallback); LuaTag STEM once enabled; Clause-to-Cash once engagements start</td>
-<td>Used by CertifyACE</td>
+<td>CertifyACE (fallback), LuaTag STEM (fallback); Clause-to-Cash once engagements start</td>
+<td>Active fallback for CertifyACE and LuaTag STEM</td>
 </tr>
 <tr>
 <td>Amazon Web Services (Lambda)</td>
 <td>Short-lived PDF processing</td>
 <td>LuaTag STEM</td>
-<td>Once enabled (target US-East)</td>
+<td>Active (US-East)</td>
 </tr>
 <tr>
 <td>Resend</td>
 <td>Transactional email (receipts, delivery links)</td>
-<td>CertifyACE; others once enabled</td>
-<td>Active for CertifyACE</td>
+<td>CertifyACE, SpecFit CAD (web STL), LuaTag STEM; others once enabled</td>
+<td>Active for CertifyACE, SpecFit CAD and LuaTag STEM</td>
 </tr>
 <tr>
 <td>Atlassian Jira Service Management</td>
@@ -299,8 +299,8 @@
 <tr>
 <td>Instantly, Bouncer</td>
 <td>Business outreach email and email verification</td>
-<td>CertifyACE, LuaTag STEM, Box Count Proof, Striping, DTF (approved batches only)</td>
-<td>No outreach sent yet</td>
+<td>CertifyACE, LuaTag STEM, Box Count Proof, Striping, DTF, EPR, Clause-to-Cash (approved batches only)</td>
+<td>Bouncer active for list verification; Instantly once enabled for approved batches</td>
 </tr>
 <tr>
 <td>Dropbox Sign</td>
@@ -355,7 +355,7 @@
 </tr>
 <tr>
 <td>Slant 3D (Portals)</td>
-<td>External checkout, printing, shipping and returns for direct web physical orders, once enabled</td>
+<td>External checkout, printing, shipping and returns for direct web physical orders (active for hero adapters)</td>
 <td>SpecFit CAD</td>
 </tr>
 </tbody>
