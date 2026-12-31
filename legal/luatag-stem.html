@@ -130,14 +130,14 @@
     <div class="container">
       <article>
 <h1 id="luatag-stem">LuaTag STEM</h1>
-<p><strong>Product terms and privacy details</strong> · Last updated December 17, 2026 · Site: luatag.dueltech.io</p>
+<p><strong>Product terms and privacy details</strong> · Last updated December 31, 2026 · Site: <a href="https://luatag.dueltech.io">luatag.dueltech.io</a></p>
 <p>LuaTag STEM converts instructors' STEM PDFs (syllabi, slides, problem sets, solution keys) into accessible PDF/UA-2 files with maths markup, and checks them with veraPDF. This page adds to the shared <a href="/legal/privacy">Privacy Policy</a> and <a href="/legal/terms">Terms of Service</a>.</p>
-<p><strong>Status:</strong> in preview. The production site shows a holding page. The PDF processing service is <strong>built but not switched on</strong>; in preview, uploads return a sample result and are not stored or forwarded.</p>
+<p><strong>Status:</strong> live at <a href="https://luatag.dueltech.io">luatag.dueltech.io</a>, with short-lived AWS Lambda PDF/UA-2 and veraPDF processing, Stripe Checkout, Net-30 university PO invoicing and pack-code delivery active.</p>
 <h2 id="1-no-student-records-ferpa">1. No student records (FERPA)</h2>
 <p>Upload <strong>only</strong> blank instructor materials: syllabi, lecture slides, blank problem sets or ungraded solution keys. <strong>Never upload student names, student IDs, rosters, grades or student work.</strong> You must confirm this with a checkbox before every upload. Uploading student education records breaks these terms.</p>
 <h2 id="2-technical-check-not-a-legal-guarantee">2. Technical check, not a legal guarantee</h2>
 <p>LuaTag STEM produces PDF/UA-2 (ISO 14289-2) files, a machine-check report from <code>verapdf --flavour ua2</code>, Canvas-ready MathML HTML and an equation spot-check sheet. <strong>Passing automated ISO 14289-2 checks is not legal advice and is not a guarantee that your institution complies with ADA Title II, Section 504 or any other law.</strong> Before giving materials to students, the instructor must review the maths notation, reading order and figure descriptions using the spot-check sheet.</p>
-<h2 id="3-how-processing-works-once-enabled">3. How processing works (once enabled)</h2>
+<h2 id="3-how-processing-works">3. How processing works</h2>
 <ul>
 <li>You upload a PDF (up to 15 MB; 2 pages on a free preview; up to 200 pages per paid job, within your pack balance) over HTTPS.</li>
 <li>A short-lived AWS Lambda process renders pages to images in a private temporary folder, sends page and equation images to OpenAI (with storage turned off) or Anthropic as a fallback, compiles the result and validates it.</li>
@@ -183,7 +183,7 @@
 <li>The FERPA checkbox, your layout choice and the uploaded PDF (which may show the instructor's name, course and institution).</li>
 <li><strong>Checkout:</strong> buyer email, P-Card or card billing details (held by Stripe), and an optional university, department, PO or cost-center field.</li>
 <li><strong>Net-30 invoice:</strong> accounts-payable email, institution, department, pack and PO number, stored on a Stripe customer and invoice.</li>
-<li><strong>Pack ledger (once enabled):</strong> a hashed access code, Stripe session ID, pack tier, pages bought and used, the FERPA confirmation, and issue and expiry dates. No document content.</li>
+<li><strong>Pack ledger:</strong> a hashed access code, Stripe session ID, pack tier, pages bought and used, the FERPA confirmation, and issue and expiry dates. No document content.</li>
 </ul>
 <p><strong>Retention:</strong> uploaded files — deleted at the end of each run (at most 15 minutes). Pack ledger: deleted 30 days after the pack expires. Invoices and payments 7 years.</p>
 <h2 id="6-liability">6. Liability</h2>
